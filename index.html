@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZimalFolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assests/logo.png" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Bootstrap & Icons -->
+    <link
+      rel="stylesheet"
+      href="assests/vendor/bootstrap-icons/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="assests/vendor/bootstrap/css/bootstrap.min.css"
+    />
+
+    <!-- AOS Animation CSS -->
+    <link href="assests/aos/aos.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div>
+      <div class="side-banner-parent">
+        <div
+          class="sidenav"
+          id="sidebar"
+          data-aos="fade-right"
+          data-aos-duration="1000"
+        >
+          <!-- Logo -->
+          <div class="img-parent">
+            <img src="assests/logo.png" alt="my image" class="logo" />
+          </div>
+
+          <!-- Name -->
+          <h1 class="side-nav-h1">Zimal Tajwer</h1>
+
+          <!-- Social Links -->
+          <div
+            class="social-links text-center"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <a href="https://x.com/coder_syntax" class="twitter"
+              ><i class="bi bi-twitter-x"></i
+            ></a>
+            <a
+              href="https://web.facebook.com/profile.php?id=61581375963138"
+              class="facebook"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a href="https://www.instagram.com/codersyntax/" class="instagram"
+              ><i class="bi bi-instagram"></i
+            ></a>
+          </div>
+
+          <!-- Navigation Links -->
+          <div class="links" data-aos="fade-up" data-aos-delay="300">
+            <a href="#"><i class="bi bi-house navicon"></i> Home</a>
+            <a href="#about-sec"><i class="bi bi-person navicon"></i> About</a>
+            <a href="#projects"
+              ><i class="bi bi-person navicon"></i> Projects</a
+            >
+            <a href="#contact"
+              ><i class="bi bi-envelope navicon"></i> Contact</a
+            >
+          </div>
+        </div>
+
+        <!-- Banner Section -->
+        <div class="banner">
+          <!-- Side Navbar -->
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <!-- Left Section -->
+          <div class="left" data-aos="fade-up" data-aos-duration="1200">
+            <center>
+              <!-- Typewriter Effect -->
+              <div class="typewriter">
+                <h2 id="typing"></h2>
+              </div>
+
+              <!-- About Paragraph -->
+              <div class="para">
+                <p style="width: 90%" class="banner-text"></p>
+              </div>
+              <!-- Resume Download Button -->
+              <a
+                href="assests/Cv.pdf"
+                download
+                class="resume-btn"
+                data-aos="zoom-in"
+                data-aos-delay="300"
+              >
+                <span>Resume</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path d="M12 16l4-5h-3V4h-2v7H8l4 5zm-9 2v2h18v-2H3z" />
+                </svg>
+              </a>
+            </center>
+          </div>
+
+          <!-- Right Section (Image) -->
+          <div class="right" data-aos="fade-left" data-aos-duration="1200">
+            <img src="assests/c.png" alt="banner image" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- about  -->
+
+    <center>
+      <h1 class="ph1" style="color: white; margin-top: 100px">About</h1>
+      <section
+        class="about-sec"
+        id="about-sec"
+        data-aos="fade-up"
+        data-aos-duration="900"
+      >
+        <div class="about-sec-container">
+          <!-- Left Large Card -->
+          <div
+            class="about-sec-left-card"
+            data-aos="fade-right"
+            data-aos-duration="900"
+          >
+            <h2>
+              I value open communication and design with purpose and precision.
+            </h2>
+          </div>
+
+          <!-- Right Cards -->
+          <div class="about-sec-right">
+            <!-- Card 1 -->
+            <div
+              class="about-sec-card"
+              data-aos="fade-left"
+              data-aos-delay="150"
+            >
+              <h2>I'm very flexible with time zone communication</h2>
+              <div class="about-sec-planet"></div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="about-sec-card"
+              data-aos="fade-left"
+              data-aos-delay="300"
+            >
+              <p>I constantly try to improve</p>
+              <h2>My Skills</h2>
+              <div class="about-sec-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>React.js</span>
+                <span>Python</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Laravel</span>
+                <span>Flutter</span>
+                <span>Dart</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="collab-sec" data-aos="fade-up" data-aos-duration="900">
+        <h2>Do you want to start a project together?</h2>
+        <button class="resume-btn" id="copyEmailBtn">Copy my email</button>
+      </section>
+    </center>
+
+    <div id="projects">
+      <section
+        class="projects-heading"
+        data-aos="fade-up"
+        data-aos-duration="900"
+      >
+        <h1 class="ph1">Recent Projects</h1>
+        <p>A small selection of recent projects on frontend for now</p>
+      </section>
+
+      <!-- project  -->
+      <div class="projectcards">
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="project-badge">https://style-morph-zimal.vercel.app/</div>
+
+          <div class="project-img-container">
+            <img
+              class="project-img"
+              src="assests/stylemorp.png"
+              alt="preview"
+            />
+          </div>
+
+          <h4 style="margin-top: 15px; font-size: 15px">
+            Style Morph Virtual Hair Try On
+          </h4>
+          <p>
+            A smart outfit-morphing site that lets you virtually try dresses on
+            your real photo in 3D.
+          </p>
+
+          <a href="https://style-morph-zimal.vercel.app/" class="proj-link"
+            >Check Live Site →</a
+          >
+        </div>
+
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="project-badge">
+            hhttps://ispicemajesty-zimal.vercel.app/
+          </div>
+
+          <div class="project-img-container">
+            <img class="project-img" src="assests/ispice.png" alt="preview" />
+          </div>
+
+          <h4 style="margin-top: 15px; font-size: 15px">
+            iSpice Majesty Restaurant website
+          </h4>
+          <p>
+            iSpice Majesty is a vibrant, modern restaurant website elegant
+            design, and an immersive user experience.
+          </p>
+
+          <a href="https://ispicemajesty-zimal.vercel.app/" class="proj-link"
+            >Check Live Site →</a
+          >
+        </div>
+      </div>
+
+      <!-- project  -->
+      <div class="projectcards">
+        <!-- style morph  -->
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="project-badge">https://wellnez.vercel.app/</div>
+
+          <div class="project-img-container">
+            <img class="project-img" src="assests/wellness.png" alt="preview" />
+          </div>
+
+          <h4 style="margin-top: 15px; font-size: 15px">
+            Your Wellness Hub Wellnez Website
+          </h4>
+          <p>
+            A serene and modern website dedicated to health, mindfulness, and
+            holistic well-being made for a contest.
+          </p>
+
+          <a href="https://wellnez.vercel.app/" class="proj-link"
+            >Check Live Site →</a
+          >
+        </div>
+
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="project-badge">
+            https://life-link-eambulance.vercel.app/
+          </div>
+
+          <div class="project-img-container">
+            <img class="project-img" src="assests/life.png" alt="preview" />
+          </div>
+
+          <h4 style="margin-top: 15px; font-size: 15px">RapidCare Ambulance</h4>
+          <p>
+            "A fast and reliable website providing emergency medical services
+            and ambulance support."
+          </p>
+
+          <a href="https://life-link-eambulance.vercel.app/" class="proj-link"
+            >Check Live Site →</a
+          >
+        </div>
+      </div>
+
+      <!-- project  -->
+      <div class="projectcards">
+        <!-- style morph  -->
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="project-badge">
+            https://futureframes-campusconnect.vercel.app/
+          </div>
+
+          <div class="project-img-container">
+            <img class="project-img" src="assests/campus.png" alt="preview" />
+          </div>
+
+          <h4 style="margin-top: 15px; font-size: 15px">
+            Campus Connect For Universities And Colleges
+          </h4>
+          <p>
+            "A dynamic contest website connecting students through challenges,
+            competitions, and campus events."
+          </p>
+
+          <a
+            href="https://futureframes-campusconnect.vercel.app/"
+            class="proj-link"
+            >Check Live Site →</a
+          >
+        </div>
+
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="project-badge">https://netfilix-zimal.vercel.app/</div>
+
+          <div class="project-img-container">
+            <img class="project-img" src="assests/netflix.png" alt="preview" />
+          </div>
+
+          <h4 style="margin-top: 15px; font-size: 15px">Netflix Clone</h4>
+          <p>
+            A practice project replicating Netflix’s interface for learning and
+            experimentation with streaming website features.
+          </p>
+
+          <a href="https://netfilix-zimal.vercel.app/" class="proj-link"
+            >Check Live Site →</a
+          >
+        </div>
+      </div>
+
+      <div class="project-card" id="m" data-aos="zoom-in" data-aos-delay="150">
+        <div class="project-badge">https://doremon-zimal.vercel.app/</div>
+
+        <div class="project-img-container">
+          <img class="project-img" src="assests/dor.png" alt="preview" />
+        </div>
+
+        <h4 style="margin-top: 15px; font-size: 15px">Doremon World</h4>
+        <p>
+          "A fun and engaging website dedicated to Doremon, featuring
+          characters, stories, and interactive content for fans."
+        </p>
+
+        <a href="https://doremon-zimal.vercel.app/" class="proj-link"
+          >Check Live Site →</a
+        >
+      </div>
+    </div>
+    <!-- footer -->
+    <footer
+      class="cta-footer"
+      data-aos="fade-up"
+      data-aos-duration="900"
+      id="contact"
+    >
+      <div class="cta-footer-content">
+        <h2>
+          Ready to take <span>your</span> digital presence to the next level?
+        </h2>
+
+        <p>
+          Reach out me today and let's discuss how I can help you achieve your
+          goals.
+        </p>
+
+        <a
+          href="mailto:zimaltajwer@gmail.com"
+          target="_blank"
+          class="resume-btn"
+        >
+          Let’s get in touch →
+        </a>
+      </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+
+    <!-- AOS JS -->
+    <script src="assests/aos/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 900,
+        easing: "ease-in-out",
+        once: true,
+        offset: 60,
+      });
+    </script>
+  </body>
+</html>
